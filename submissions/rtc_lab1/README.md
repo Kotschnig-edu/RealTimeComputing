@@ -53,7 +53,7 @@ Dict size calculation added
 
 ### zybo_tut10.py
 
-$comment filtering
+'$ comment filtering
 
 ### zybo_tut11.py
 ### zybo_tut12.py
