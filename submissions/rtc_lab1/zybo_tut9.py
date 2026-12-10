@@ -16,25 +16,27 @@ def list_scripts():
     for file in os.listdir("."):
         size = os.path.getsize(file)
         file_list.append([file,size])
-
+    
     for i,file in enumerate(file_list):
-        print('{:4d}\t{}\t{} bytes'.format(i,file[0],file[1]))
+        print('{:4d}\t{}\t{} bytes'.format(i,file[0],file[1]))  
     return file_list
 
 result = list_scripts()
 
-sorted_result = sorted(list_scripts(),reverse = True)
+sorted_result = sorted(list_scripts(),reverse = True) 
 print('\n---------------------------------------')
 print(result)
 print('\n---------------------------------------')
 print(sorted_result)
 print('\n---------------------------------------')
-
+    
 #====================================================================================
-#  TODO: 1) from the result list, create a list which only contains the file sizes,
+#  TODO: 1) from the result list, create a list which only contains the file sizes, 
 #        2) sort this list in ascending order  and print it
 #        3) compute and print the sum of all file sizes
-
+  
 
 while True:
     time.sleep(1)
+    
+    

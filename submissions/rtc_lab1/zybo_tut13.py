@@ -15,11 +15,11 @@ class RegBlock:
         self.size = size
         #print(baseAddress)
         with open("/dev/mem", "r+b" ) as f:
-            self.mem = mmap.mmap(f.fileno(), size,
+            self.mem = mmap.mmap(f.fileno(), size, 
                        offset = baseAddress)
     def close(self):
         self.mem.close()
-
+        
     def set_u32(self, address, val):
         address = address * 4
         self.mem[address:address+4] = struct.pack("<L", val & 0xffffffff)
@@ -27,3 +27,5 @@ class RegBlock:
     def get_u32(self, address):
         address = address * 4
         return struct.unpack("L", self.mem[address:address+4])[0]
+        
+   

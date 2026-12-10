@@ -16,9 +16,9 @@ def list_scripts():
     for file in os.listdir("."):
         if file.endswith(".py"):
              file_list.append(file)
-
+    
     for i,file in enumerate(file_list):
-        print('{:4d}\t{}'.format(i,file))
+        print('{:4d}\t{}'.format(i,file))  
     return file_list
 
 file_list = list_scripts()
@@ -36,6 +36,7 @@ for file in file_list:
                 comment = line[position+8:].strip()  # strip newline char from line
         if found:
             c_list.append([file,comment])
+
 for item in c_list:
     print(item[0],item[1])
 
@@ -61,7 +62,7 @@ for file in file_list:
                     index = int(index)  # convert string into integer
         if lfound:
             l_list.append([file,index,comment])
-
+           
 l_list = sorted(l_list, key = lambda x: x[1]) # sort list according to second element (has index 1)
 for item in l_list:
     print('{}\t{}\t{}'.format(item[0],item[1],item[2]))
@@ -71,13 +72,15 @@ if True:
         cmd = 'copy {} tuts{}zybo_tut{:d}.py'.format(item[0],os.path.sep,i)
         print(cmd)
         os.system(cmd)
-
-
-
+    
+    
+    
 #===========================================================================
 #  TODO:
 #     change the code such that only the first occurrence of $comment is found!
 #     because this fails for particularly THIS python script
-#
+#    
 while True:
     time.sleep(1)
+    
+    

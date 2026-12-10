@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Mon Mar  8 21:08:32 2021
+Created on Mon Mar  8 21:08:32 2021 
 
 @author: Net
 $list 120
@@ -13,8 +13,8 @@ ip_dict = {'bridge': 0x43C00000, 'core': 0x83C10000}
 ip = dict()
 
 for i,key in enumerate(ip_dict):
-    ip[key] = RegBlock(ip_dict[key],0x1000,'D:\\mem{:d}.bin'.format(i))
-print(ip)
+    ip[key] = RegBlock(ip_dict[key],0x1000,'D:\\mem{:d}.bin'.format(i))  
+print(ip)     
 
 ip['bridge'].set_u32(0x1,0x12345678)  # write 0x12345678 to register addr 0x1
 

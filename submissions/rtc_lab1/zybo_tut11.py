@@ -15,12 +15,12 @@ print(type(price_dict),price_dict)
 
 for key in price_dict:
     print('KEY=',key,'VALUE=',price_dict[key])
-
+    
 with open('dict.txt','w') as f:
     f.write(str(price_dict))
-
+    
 with open('dict.txt','r') as f:
-    loaded_dict = eval(f.read())
+    loaded_dict = eval(f.read())    
 
 print('loaded dictionary:',loaded_dict)
 

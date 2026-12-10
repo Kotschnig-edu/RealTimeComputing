@@ -17,9 +17,9 @@ ip = dict()
 # create memory mappings for the 2 ip-cores
 for i,key in enumerate(ip_dict):
     ip[key] = RegBlock(ip_dict[key],0x1000,'D:\\mem{:d}.bin'.format(i))
-
+    
 def profiler(n):
-    return ip['bridge'].get_u32(profiler_addr+n)
+    return ip['bridge'].get_u32(profiler_addr+n)         
 
 def get_sliders():
     value = ip['core'].get_u32(sliders_addr)
@@ -29,15 +29,15 @@ def get_sliders():
 
 def set_pmod(val):
     ip['core'].set_u32(pmod_addr,val)
-
+    
 def set_leds(val):
     # to be done
     pass
-
+    
 def get_buttons(val):
     # to be done
     pass
-
+    
 #=========================================================================================
 #  TODO: 1) instead of sliders, read button state and output values on console and on leds
 #

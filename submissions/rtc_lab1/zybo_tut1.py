@@ -31,13 +31,13 @@ if sum_1 > sum_2:
     print('sum_1 is greater than sum_2')
 else:
     print('sum_1 is not greater than sum_2')
-
+    
 if value_1 > value_2:
-    print('value_1 is greater than value_2')
+    print('value_1 is greater than value_2')    
 elif value_1 == value_2:
     print('value_1 is equal to value_2')
 else:
-    print('value_1 is less than value_2')
+    print('value_1 is less than value_2')    
 
 #---- data type 'string' --------------
 msg_1 = 'This is a message'
@@ -45,11 +45,11 @@ msg_2 = "This is another message"
 msg_3 = 'Here is "msg_3"'
 msg_4 = "There may be another 'msg_4' existing!"
 
-"""
+""" 
 This is a comment string
 that occupies two lines!
 """
-
+    
 
 print(msg_1, type(msg_1))
 print(msg_2, type(msg_2))

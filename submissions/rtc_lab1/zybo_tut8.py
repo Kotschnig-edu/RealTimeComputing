@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Tue Mar  9 17:45:39 2021
+Created on Tue Mar  9 17:45:39 2021 
 
 @author: Net
 $list 70
@@ -18,10 +18,10 @@ print('\nList multiple:',list3)
 list4 = []
 for i in range(10):
     list4.append(i*i)
-print('\nAppending values to empty list:',list4)
+print('\nAppending values to empty list:',list4)    
 
 element = list4.pop()
-print('\nPop last element from list:',element,'Remaining List:',list4)
+print('\nPop last element from list:',element,'Remaining List:',list4)    
 
 list5 = ['toast','butter','honey']
 list6 = sorted(list5)
@@ -33,6 +33,6 @@ print('\n',list5,list6,list7)
 #
 #         1) create sorted lists in ascending and descending order and print the lists
 #         2) pop the first element from the list and append 'burnt' at the end - print the result
-#         3) again, sort in ascending and descending order and print
+#         3) again, sort in ascending and descending order and print 
 while True:
     time.sleep(1)

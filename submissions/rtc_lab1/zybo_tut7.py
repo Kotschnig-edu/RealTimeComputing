@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Tue Mar  9 18:59:55 2021
+Created on Tue Mar  9 18:59:55 2021 
 
 @author: Net
 $list 60
@@ -30,19 +30,18 @@ print('type=',type(list4), 'content=',list4)
 
 
 for item in list4:
-    print(item)
+    print(item)  
 
 for item in list4:
-    print(item,end=',')
+    print(item,end=',')  
 print('\n')
 
 for i,item in enumerate(list3):
-    print('{:4d}\t{}'.format(i,item))
-
+    print('{:4d}\t{}'.format(i,item))  
 
 #==============================================================================
 #
-#  TODO:  create a list of 10 elements, containing odd numbers in ascending order,
+#  TODO:  create a list of 10 elements, containing odd numbers in ascending order, 
 #         starting from 4, and print the list
 
 while True:

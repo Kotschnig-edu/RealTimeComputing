@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Tue Mar  9 17:45:39 2021
+Created on Tue Mar  9 17:45:39 2021 
 
 @author: Net
 $list 40
@@ -23,10 +23,10 @@ for file in os.listdir():
 
 #--printout file list,  enumeration also yields the list index
 for i,file in enumerate(file_list):
-    print('{:4d}\t{}'.format(i,file))
+    print('{:4d}\t{}'.format(i,file))  
 
 #=======================================================================
-# TODO:
+# TODO:  
 #    1)  add and print an extra list that contains all NON-Python files!
 
 while True:

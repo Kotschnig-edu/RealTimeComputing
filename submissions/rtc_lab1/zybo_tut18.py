@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Mon Mar  8 21:08:32 2021
+Created on Mon Mar  8 21:08:32 2021 
 
 @author: Net
 $list 130
@@ -8,7 +8,7 @@ $comment RegBlock example with dma bridge - reading profiler time stamps
 """
 import time
 
-from regBlockEMU import RegBlock
+from regBlockEMU import RegBlock 
 
 ip_dict = {'bridge': 0x43C00000, 'core': 0x83C10000}
 
@@ -16,8 +16,8 @@ ip = dict()
 
 for i,key in enumerate(ip_dict):
     ip[key] = RegBlock(ip_dict[key],0x1000,'D:\\mem{:d}.bin'.format(i))
-
-print(ip)
+    
+print(ip)     
 
 ip['bridge'].set_u32(0x1,0x12345678)
 
@@ -38,9 +38,10 @@ print(timestamps)
 print('List of timestamps from profiler register 0x200 in IP-core "dma_axi_bridge":')
 for item in timestamps:
     print('{} ms'.format(item/100000))
+
 #=============================================================================================
 #
-#  TODO:  determine the min, max and average delta times of the for-loop iterations in usec
+#  TODO:  determine the min, max and average delta times of the for-loop iterations in usec 
 
 while True:
     time.sleep(1)

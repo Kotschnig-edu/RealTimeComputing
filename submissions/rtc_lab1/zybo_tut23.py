@@ -13,7 +13,7 @@ if os.name == 'posix':
     matplotlib.use('TkAgg')
 import matplotlib.pyplot as plt
 from matplotlib import image
-from matplotlib import pyplot as plt
+from matplotlib import pyplot as plt 
 
 # load image as pixel array
 image = image.imread('python_logo.png')

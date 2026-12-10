@@ -14,7 +14,7 @@ example_fruit1 = fruit_module.Fruit('orange',1.0,2)
 print('My first example fruit = ',example_fruit1.__dict__)
 
 # Example: import a specific class from a Python file
-from fruit_module import Fruit
+from fruit_module import Fruit    
 # instantiate an object of imported class "Fruit! and print its attributes
 example_fruit2 = Fruit('orange',1.0,2)
 print('My second example fruit = ',example_fruit2.__dict__.keys())
@@ -37,26 +37,28 @@ print('\nAll fruits we shopped:-------')
 for item in shopping_list:
     print(item.number_of_fruits, item.fruit_type)
 # what we shopped:
-
+    
 """
-An iterable is any Python object capable of returning its members one at a time,
-permitting it to be iterated over in a for-loop.
-Familiar examples of iterables include lists, tuples, and strings
+An iterable is any Python object capable of returning its members one at a time, 
+permitting it to be iterated over in a for-loop. 
+Familiar examples of iterables include lists, tuples, and strings 
 - any such sequence can be iterated over in a for-loop
-"""
+"""    
 # get total weight of all fruits
 weight = 0
 for item in shopping_list:
     weight += item.get_weight()
-print('\nTotal weight of fruit purchase is: {} kg'.format(weight))
+print('\nTotal weight of fruit purchase is: {} kg'.format(weight))    
 
 # get total cost of our purchase
 cost = 0
 for item in shopping_list:
     cost += item.get_price(seasonal_prices)
-print('Total cost of fruit purchase is: {} €'.format(cost))
-
+print('Total cost of fruit purchase is: {} €'.format(cost))    
+    
 import time
 while True:
     time.sleep(1)
-#
+#     
+        
+        

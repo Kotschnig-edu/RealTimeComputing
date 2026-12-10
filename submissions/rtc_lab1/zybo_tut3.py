@@ -21,29 +21,29 @@ another_list = [1,'text',3.14,my_list]
 print('---my_list:----------- ')
 for item in my_list:
     print(item)
-
+    
 print('\n---another_list:----------- ')
 for item in another_list:
     print(item)
 
-print('\n----append item to list:-------')
+print('\n----append item to list:-------')    
 my_list.append(1000)
-print(my_list)
+print(my_list)    
 print('length of "my_list" is:',len(my_list))
 
-print('\n----pop first item from list:-------')
+print('\n----pop first item from list:-------')    
 my_list.pop(0)
-print(my_list)
+print(my_list)    
 print('length of "my_list" is:',len(my_list))
 
-print('\n----pop last item from list:-------')
+print('\n----pop last item from list:-------')    
 my_list.pop()
-print(my_list)
+print(my_list)    
 print('length of "my_list" is:',len(my_list))
 
-print('\n----insert item into list:-------')
+print('\n----insert item into list:-------')    
 my_list.insert(1,'animal')
-print(my_list)
+print(my_list)    
 print('length of "my_list" is:',len(my_list))
 
 ##---- enumeration --------------------------
@@ -67,7 +67,7 @@ print('Boolean value:',other_value,'type=',type(other_value))
 
 if my_bool_value:
     print('my_bool_value is True')
-
+    
 if not your_bool_value:
     print('Wow, your_bool_value is False!')
 

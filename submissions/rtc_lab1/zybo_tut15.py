@@ -15,18 +15,18 @@ class Fruit():
         self.fruit_type       = fruit_type
         self.fruit_size       = fruit_size
         self.number_of_fruits = number_of_fruits
-
+    
     # --- class method ---
     def get_price(self, seasonal_prices):
         seasonal_value = seasonal_prices[self.fruit_type]
         total_price = self.fruit_size*self.number_of_fruits*seasonal_value
         return total_price
-
+    
     # --- class method ---
     def get_weight(self):
         total_weight = self.fruit_size*self.number_of_fruits
         return total_weight
-
+    
 # we go shopping
 
 # seasonal prices in €/kg
@@ -45,26 +45,28 @@ print('\nAll fruits we shopped:-------')
 for item in shopping_list:
     print(item.number_of_fruits, item.fruit_type)
 # what we shopped:
-
+    
 """
-An iterable is any Python object capable of returning its members one at a time,
-permitting it to be iterated over in a for-loop.
-Familiar examples of iterables include lists, tuples, and strings
+An iterable is any Python object capable of returning its members one at a time, 
+permitting it to be iterated over in a for-loop. 
+Familiar examples of iterables include lists, tuples, and strings 
 - any such sequence can be iterated over in a for-loop
-"""
+"""    
 # get total weight of all fruits
 weight = 0
 for item in shopping_list:
     weight += item.get_weight()
-print('\nTotal weight of fruit purchase is: {} kg'.format(weight))
+print('\nTotal weight of fruit purchase is: {} kg'.format(weight))    
 
 # get total cost of our purchase
 cost = 0
 for item in shopping_list:
     cost += item.get_price(seasonal_prices)
-print('Total cost of fruit purchase is: {} €'.format(cost))
-
+print('Total cost of fruit purchase is: {} €'.format(cost))    
+    
 import time
 while True:
     time.sleep(1)
-#
+#     
+        
+        
