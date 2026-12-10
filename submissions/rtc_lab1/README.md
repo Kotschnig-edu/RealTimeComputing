@@ -28,12 +28,33 @@ Looked at it.
 Looked at it.
 
 ### zybo_tut4.py
+
+Looked at it.
+
 ### zybo_tut5.py
+
+Non python file loop added.
+
 ### zybo_tut6.py
+
+Total item count added.
+
 ### zybo_tut7.py
+
+Odd list todo added
+
 ### zybo_tut8.py
+
+Steaks doneness added (list exercise)
+
 ### zybo_tut9.py
+
+Dict size calculation added
+
 ### zybo_tut10.py
+
+$comment filtering
+
 ### zybo_tut11.py
 ### zybo_tut12.py
 ### zybo_tut13.py
@@ -45,3 +66,5 @@ Looked at it.
 ### zybo_tut19.py
 ### zybo_tut20.py
 ### zybo_tut21.py
+### zybo_tut22.py
+### zybo_tut23.py

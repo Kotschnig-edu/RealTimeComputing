@@ -33,5 +33,8 @@ print('\n---------------------------------------')
 #  TODO: print out also the number of all files
 #        inside our current working directory     
 
+list_of_all = list_scripts('')
+print(f"Number of total files: {len(list_of_all)}")
+
 while True:
     time.sleep(1)

@@ -32,9 +32,17 @@ print('\n---------------------------------------')
     
 #====================================================================================
 #  TODO: 1) from the result list, create a list which only contains the file sizes, 
+
+file_size = [i[1] for i in sorted_result]
+print(file_size)
 #        2) sort this list in ascending order  and print it
+file_size.sort()
+print(file_size)
 #        3) compute and print the sum of all file sizes
-  
+sum = 0
+for item in file_size:
+    sum += item
+print(f"Total bytes: {sum}")  
 
 while True:
     time.sleep(1)

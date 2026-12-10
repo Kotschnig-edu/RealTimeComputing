@@ -36,6 +36,7 @@ for file in file_list:
                 comment = line[position+8:].strip()  # strip newline char from line
         if found:
             c_list.append([file,comment])
+            break
 
 for item in c_list:
     print(item[0],item[1])
@@ -71,7 +72,7 @@ if True:
     for i,item in enumerate(l_list):
         cmd = 'copy {} tuts{}zybo_tut{:d}.py'.format(item[0],os.path.sep,i)
         print(cmd)
-        os.system(cmd)
+        # os.system(cmd)
     
     
     

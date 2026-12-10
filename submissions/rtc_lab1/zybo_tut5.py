@@ -28,6 +28,13 @@ for i,file in enumerate(file_list):
 #=======================================================================
 # TODO:  
 #    1)  add and print an extra list that contains all NON-Python files!
+non_python_files = []
+for f in os.listdir():
+    if not f.endswith('.py'):
+        non_python_files.append(f)
+
+for index, file in enumerate(non_python_files):
+    print(f"File {index} is a non-pythonic file: {file}")
 
 while True:
     time.sleep(1)

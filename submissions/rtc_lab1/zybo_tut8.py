@@ -32,7 +32,20 @@ print('\n',list5,list6,list7)
 #  TODO:  create a list with the following strings:  'raw' , 'well-done' , 'medium'
 #
 #         1) create sorted lists in ascending and descending order and print the lists
+steak_doneness = ["raw",'well-done','medium']
+print(steak_doneness)
+steak_doneness.sort(reverse=True)
+print(steak_doneness)
+steak_doneness.sort()
+print(steak_doneness)
 #         2) pop the first element from the list and append 'burnt' at the end - print the result
+steak_doneness.pop(0)
+steak_doneness.append("burned")
+print(steak_doneness)
 #         3) again, sort in ascending and descending order and print 
+steak_doneness.sort(reverse=True)
+print(steak_doneness)
+steak_doneness.sort()
+print(steak_doneness)
 while True:
     time.sleep(1)

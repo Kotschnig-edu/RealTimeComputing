@@ -44,5 +44,10 @@ for i,item in enumerate(list3):
 #  TODO:  create a list of 10 elements, containing odd numbers in ascending order, 
 #         starting from 4, and print the list
 
+odd_list = [i for i in range(4, 4*10) if i % 2 == 1][:10]
+print("odd list:")
+for i,item in enumerate(odd_list):
+    print('{:4d}\t{}'.format(i,item))  
+
 while True:
     time.sleep(1)
