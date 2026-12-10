@@ -10,3 +10,8 @@ This was a leagacy presentation and the real TODOs for the lab are now in 04_RTC
 
 ## 04_RTC_LAB1.pdf
 
+### zybo_tut01.py
+
+Data types for sys.platform on both : str
+Data types for platform.architecture() on both : tuple
+
