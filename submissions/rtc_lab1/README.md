@@ -88,7 +88,13 @@ Timing analysed and min/max implemented
 Implemented and analysed the code.
 
 ### zybo_tut19.py
+
+Done. Had to remove 1st measurement
+
 ### zybo_tut20.py
+
+Register added and timing calulus
+
 ### zybo_tut21.py
 ### zybo_tut22.py
 ### zybo_tut23.py

@@ -27,7 +27,10 @@ print(timestamp)
 
 #===================================================
 #  TODO: 1) Determine the runtime jitter of the for-loop
-#        
+timestamp.pop(0)
+jitter = max(timestamp) - min(timestamp)
+print(f"jitter = {jitter/100000}ms")
+
 #
 cnt = 0
 while True:
