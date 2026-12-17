@@ -30,13 +30,17 @@ buzzer_state = 0
 buzzer_select = 1
 
 profiler(0)                        # dummy read from profiler register
+sum = 0
 while True:
     buzzer_state = 1-buzzer_state
     buzzer_reg = (buzzer_state << 4) + buzzer_select
     ip['core'].set_u32(buzzer_addr,buzzer_reg)  # write value to buzzer register
     deltatime = profiler(0)  / 100000          # time difference for loop iteration
+    sum += deltatime
     if (cnt % 1000) == 0:
         print('Loop iteration time = {:.3f} ms'.format(deltatime))
+        print(f"freq: {1000/((sum/1000)*2)}Hz")
+        sum = 0
     cnt += 1
     sleeptime = 0.001
     time.sleep(sleeptime)

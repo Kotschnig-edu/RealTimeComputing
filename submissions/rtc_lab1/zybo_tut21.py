@@ -34,15 +34,23 @@ def set_pmod(val):
 #=============================================================================================
 #
 #  TODO: write a similar function to access the buttons, and also print the button state
+def get_buttons():
+    value = ip['core'].get_u32(sliders_addr)
+    value &= 0xF
+    return value
+
 #
 pmod_addr =0 # 0 is a placeholder address!   obtain this value from the register table !!!!!
 cnt = 0
 while True:
     profiler(0)                 # dummy read from profiler register
     sliders = get_sliders()
+    buttons = get_buttons()
     set_pmod(sliders)
     deltatime = profiler(0)     # time difference since dummy read
     if (cnt % 10) == 0:
+        print("\n")
+        print(buttons)
         print(sliders,end='\r')
         print('sliders = {:X}\r'.format(sliders),end='')
     cnt += 1

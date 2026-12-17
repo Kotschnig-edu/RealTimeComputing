@@ -95,6 +95,13 @@ Done. Had to remove 1st measurement
 
 Register added and timing calulus
 
+### zybo_tut20a.py
+
+Loop freq calculation done
+
 ### zybo_tut21.py
+
+buttons read
+
 ### zybo_tut22.py
 ### zybo_tut23.py
