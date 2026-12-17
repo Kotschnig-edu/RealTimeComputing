@@ -72,8 +72,17 @@ Looked at it and understood
 Looked at it and understood
 
 ### zybo_tut15.py
+
+Looked at it and understood
+
 ### zybo_tut16.py
+
+Imported missing file to be able to execute it
+
 ### zybo_tut17.py
+
+Timing analysed and min/max implemented
+
 ### zybo_tut18.py
 ### zybo_tut19.py
 ### zybo_tut20.py

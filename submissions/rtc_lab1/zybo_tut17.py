@@ -35,7 +35,13 @@ print(delta)
 
 #=========================================================
 #  TODO: 1) analyze the results of the measurements
+#[100, 100, 100, 100, 101, 100, 100, 100, 100] delays are in very cloes range. two runs showed results within 100-101
 #        2) determine the max. and min. delta time
-
+max = delta[0]
+min = delta[0]
+for item in delta:
+    if(max < item):max = item
+    if(min > item):min = item
+print(f"max = {max}; min = {min}")
 while True:
     time.sleep(1)
