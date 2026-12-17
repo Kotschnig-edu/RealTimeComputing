@@ -26,7 +26,17 @@ print('loaded dictionary:',loaded_dict)
 
 #==================================================================================================
 # TODO: change the dictionary such that the price becomes the key and the fruit becomes the value !
+reversed_dict = {}
+for key, value in price_dict.items():
+    reversed_dict[value] = key
 #       save the dictionary to a text file, reload it again and print it out
+with open('dict_reversed.txt','w') as f:
+    f.write(str(reversed_dict))
+    
+with open('dict_reversed.txt','r') as f:
+    loaded_dict_reversed = eval(f.read())  
+
+print('reversed dictionary:',loaded_dict_reversed)
 
 while True:
     time.sleep(1)
