@@ -60,8 +60,17 @@ Dict size calculation added
 Reverting the dict done
 
 ### zybo_tut12.py
+
+File dict sorting done
+
 ### zybo_tut13.py
+
+Looked at it and understood
+
 ### zybo_tut14.py
+
+Looked at it and understood
+
 ### zybo_tut15.py
 ### zybo_tut16.py
 ### zybo_tut17.py
