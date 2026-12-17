@@ -42,6 +42,13 @@ for item in timestamps:
 #=============================================================================================
 #
 #  TODO:  determine the min, max and average delta times of the for-loop iterations in usec 
-
+max = timestamps[0]
+min = timestamps[0]
+sum = 0
+for item in timestamps:
+    if(max < item):max = item
+    if(min > item):min = item
+    sum += item
+print(f"max = {max/100000}; min = {min/100000}, delta = {(sum/len(timestamps))/100000}")
 while True:
     time.sleep(1)

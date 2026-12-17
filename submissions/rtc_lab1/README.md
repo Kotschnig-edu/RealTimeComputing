@@ -84,6 +84,9 @@ Imported missing file to be able to execute it
 Timing analysed and min/max implemented
 
 ### zybo_tut18.py
+
+Implemented and analysed the code.
+
 ### zybo_tut19.py
 ### zybo_tut20.py
 ### zybo_tut21.py
