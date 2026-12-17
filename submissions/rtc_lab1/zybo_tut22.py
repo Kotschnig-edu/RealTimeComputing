@@ -31,12 +31,12 @@ def set_pmod(val):
     ip['core'].set_u32(pmod_addr,val)
     
 def set_leds(val):
-    # to be done
-    pass
+    ip['core'].set_u32(0x01,val)
     
 def get_buttons(val):
-    # to be done
-    pass
+    value = ip['core'].get_u32(val)
+    value &= 0xF
+    return value
     
 #=========================================================================================
 #  TODO: 1) instead of sliders, read button state and output values on console and on leds
@@ -45,12 +45,12 @@ pmod_addr = 0x05
 cnt = 0
 while True:
     profiler(0)                 # dummy read from profiler register
-    sliders = get_sliders()
-    set_pmod(sliders)
-    set_leds(sliders)
+    buttons = get_buttons(0x00)
+    # set_pmod(sliders)
+    set_leds(buttons)
     deltatime = profiler(0)     # time difference since dummy read
     if (cnt % 10) == 0:
-        print(sliders,end='\r')
-        print('sliders = {:X}\r'.format(sliders),end='')
+        print(buttons,end='\r')
+        print('buttons = {:X}\r'.format(buttons),end='')
     cnt += 1
     time.sleep(0.1)
